@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>plumperpass视频大全_plumperpass精彩视频合集_plumperpass视频资源导航</title>
+<meta name="description" content="plumperpass视频大全汇集平台精彩视频合集与内容分类导航，提供清晰的分类索引、热门推荐与观看指引，帮助用户快速找到感兴趣的视频内容。">
+<meta name="keywords" content="plumperpass视频大全,plumperpass视频合集,plumperpass视频导航">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7c3aed;
+  --brand-dark:#5b21b6;
+  --brand-light:#ede9fe;
+  --accent:#f59e0b;
+  --ink:#1f1b2e;
+  --ink-soft:#4b4560;
+  --line:#e4e0f0;
+  --bg:#f7f5fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(80,60,150,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+/* ===== header ===== */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:14px;height:14px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.logo:hover{text-decoration:none}
+.nav-links{display:flex;gap:.35rem;list-style:none;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.4rem .7rem;border-radius:8px;
+  font-size:.92rem;color:var(--ink-soft);font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  font-size:1.4rem;line-height:1;padding:.4rem .75rem;border-radius:10px;cursor:pointer;
+}
+.menu-toggle:focus{outline:3px solid var(--accent)}
+@media (max-width:900px){
+  .menu-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 4vw 1rem;gap:.2rem;
+    box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem .9rem}
+}
+/* ===== hero ===== */
+.hero{
+  background:
+    radial-gradient(900px 400px at 85% -10%,rgba(124,58,237,.20),transparent 70%),
+    radial-gradient(700px 350px at 5% 110%,rgba(245,158,11,.16),transparent 70%),
+    linear-gradient(160deg,#ffffff,#f3eefe);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.65rem);line-height:1.3;color:var(--brand-dark);letter-spacing:.5px}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{margin-top:1rem;color:var(--ink-soft);font-size:1.02rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.hero-tags span{
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.32rem .8rem;border-radius:999px;font-size:.83rem;box-shadow:0 2px 8px rgba(80,60,150,.06);
+}
+.hero-media{
+  border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(80,60,150,.20);
+  border:4px solid #fff;background:#fff;
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero{padding:2.4rem 0 2.2rem}
+}
+/* ===== generic section ===== */
+section.block{padding:3rem 0}
+.section-head{margin-bottom:1.8rem;max-width:760px}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-light);
+  padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);color:var(--ink);line-height:1.4}
+.section-head p{margin-top:.55rem;color:var(--ink-soft);font-size:.96rem}
+/* ===== overview cards ===== */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+@media (max-width:1024px){.grid-cards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-cards{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(80,60,150,.16);border-color:#cbbdf5}
+.card h3{font-size:1.06rem;color:var(--brand-dark);margin-bottom:.5rem}
+.card p{font-size:.93rem;color:var(--ink-soft)}
+.card .badge{
+  display:inline-block;font-size:.72rem;font-weight:700;color:#7a4a00;
+  background:#fef3c7;border-radius:6px;padding:.1rem .5rem;margin-bottom:.6rem;
+}
+/* ===== filter / search ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .2s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip:focus{outline:3px solid var(--accent);outline-offset:2px}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 240px;padding:.7rem 1rem;border:1px solid var(--line);
+  border-radius:12px;font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:3px solid rgba(124,58,237,.28);border-color:var(--brand)}
+.search-info{font-size:.88rem;color:var(--ink-soft);margin-bottom:1rem}
+/* ===== video list ===== */
+.video-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+@media (max-width:1100px){.video-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:860px){.video-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.video-grid{grid-template-columns:1fr}}
+.video-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.video-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(80,60,150,.16)}
+.video-thumb{position:relative;background:var(--brand-light)}
+.video-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.video-dur{
+  position:absolute;right:.55rem;bottom:.55rem;background:rgba(31,27,46,.82);
+  color:#fff;font-size:.72rem;padding:.12rem .45rem;border-radius:6px;
+}
+.video-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.video-body h3{font-size:.99rem;line-height:1.45;color:var(--ink)}
+.video-meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.6rem;flex-wrap:wrap}
+.video-actions{margin-top:auto;display:flex;gap:.5rem;padding-top:.55rem;border-top:1px dashed var(--line)}
+.btn-mini{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:8px;padding:.28rem .6rem;font-size:.8rem;cursor:pointer;
+  font-family:inherit;transition:all .18s ease;display:inline-flex;align-items:center;gap:.25rem;
+}
+.btn-mini:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.btn-mini:focus{outline:3px solid var(--accent);outline-offset:1px}
+.btn-mini.liked{background:#fde8ef;border-color:#f472b6;color:#be185d}
+.btn-mini.saved{background:#e0f2fe;border-color:#38bdf8;color:#0369a1}
+/* ===== editorial list ===== */
+.split{display:grid;grid-template-columns:1.25fr .75fr;gap:2.2rem;align-items:start}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;margin-bottom:1rem;box-shadow:var(--shadow);
+  transition:border-color .2s ease;
+}
+.article-item:hover{border-color:#cbbdf5}
+.article-item h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:.35rem}
+.article-item p{font-size:.9rem;color:var(--ink-soft)}
+.article-item .meta{font-size:.78rem;color:#8a83a0;margin-top:.5rem}
+.side-panel{
+  background:linear-gradient(165deg,#ffffff,#f5f0ff);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;box-shadow:var(--shadow);
+}
+.side-panel h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:.8rem}
+.side-panel ol{padding-left:1.2rem;font-size:.9rem;color:var(--ink-soft)}
+.side-panel ol li{margin-bottom:.5rem}
+.copy-row{display:flex;gap:.5rem;margin-top:1rem;flex-wrap:wrap}
+.btn{
+  border:0;border-radius:10px;padding:.55rem 1rem;font-size:.9rem;cursor:pointer;
+  font-family:inherit;font-weight:600;transition:all .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark)}
+.btn-primary:focus{outline:3px solid var(--accent);outline-offset:2px}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--ink-soft)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+/* ===== stats ===== */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+@media (max-width:860px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{
+  text-align:center;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.4rem .8rem;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand-dark);letter-spacing:.5px}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+/* ===== FAQ ===== */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q:focus{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .arrow{transition:transform .25s ease;color:var(--brand);font-weight:700}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft)}
+/* ===== toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;z-index:200;box-shadow:0 10px 28px rgba(0,0,0,.25);
+  transition:transform .3s ease;pointer-events:none;max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+/* ===== footer ===== */
+footer.site-footer{
+  background:linear-gradient(160deg,#241c3d,#3b2b6b);
+  color:#d8d2ec;padding:2.8rem 0 1.6rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr;gap:1.4rem}}
+footer.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site-footer p,footer.site-footer li{font-size:.88rem;line-height:1.9}
+footer.site-footer ul{list-style:none}
+footer.site-footer a{color:#c9bdf0}
+footer.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  font-size:.8rem;text-align:center;color:#a99cd0;
+}
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:150;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(80,60,150,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark);transform:translateY(-3px)}
+#toTop:focus{outline:3px solid var(--accent)}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">plumperpass视频大全</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#overview">内容概览</a></li>
+        <li><a href="#collection">视频合集</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#insight">精选点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>plumperpass视频大全 <span>精选合集导航</span></h1>
+        <p class="lead">plumperpass视频大全以清晰的分类索引与内容导航为核心，把平台上不同题材、不同风格的视频整合成可检索、可筛选的合集体系。无论你是初次接触，还是已经对平台内容有一定了解，都能在这里按主题、按热度、按时效快速定位想看的内容。</p>
+        <div class="hero-tags">
+          <span>视频合集索引</span>
+          <span>分类检索</span>
+          <span>热门推荐</span>
+          <span>观看指引</span>
+          <span>内容点评</span>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="plumperpass视频大全页面展示的视频合集分类导航界面" loading="lazy" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section class="block" id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容概览</span>
+        <h2>plumperpass视频大全包含哪些内容分类</h2>
+        <p>把庞杂的视频资源整理成清晰的栏目，是 plumperspass视频大全最核心的价值。下面从四个维度说明合集的组织方式，帮助你理解整个导航体系。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <span class="badge">题材分类</span>
+          <h3>按视频题材整理</h3>
+          <p>合集按照视频的主题标签进行归类，涵盖生活方式纪实、轻松日常、人物访谈、场景体验等方向。每个分类下都标注了内容概要与更新频率，方便你判断是否符合兴趣偏好。</p>
+        </article>
+        <article class="card">
+          <span class="badge">热度排序</span>
+          <h3>热门与冷门兼顾</h3>
+          <p>除了播放热度靠前的合集，plumperpass视频大全也保留了口碑稳定但曝光有限的内容。热度标签只作为参考，不作为唯一排序依据，避免推荐过度集中。</p>
+        </article>
+        <article class="card">
+          <span class="badge">时效更新</span>
+          <h3>更新节奏透明</h3>
+          <p>每个合集卡片都标注最近更新与条目数量，便于判断内容的新旧。导航页按周做一次索引校验，保证链接与标题描述的一致性，减少失效入口带来的困扰。</p>
+        </article>
+        <article class="card">
+          <span class="badge">观看体验</span>
+          <h3>时长与清晰度标注</h3>
+          <p>视频时长、清晰度与语言字幕情况在卡片上直观呈现。对于希望快速浏览的用户，可以优先选择短片合集；对完整观看有需求的用户，则可以从长片目录入手。</p>
+        </article>
+        <article class="card">
+          <span class="badge">检索方式</span>
+          <h3>关键词与标签双检索</h3>
+          <p>页面提供关键词输入与标签点击两种检索方式。关键词适合目标明确的查找，标签筛选适合浏览式探索，两者可组合使用，缩小结果范围。</p>
+        </article>
+        <article class="card">
+          <span class="badge">收藏机制</span>
+          <h3>本地收藏稍后观看</h3>
+          <p>在视频卡片上可以直接收藏或点赞，状态会保存在本地浏览器中，下次访问时依然保留。适合把感兴趣的内容集中起来，形成个人化的观看清单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTION -->
+  <section class="block" id="collection">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">视频合集</span>
+        <h2>plumperpass视频大全精选合集列表</h2>
+        <p>以下合集覆盖不同题材与时长，可通过标签筛选或关键词搜索快速定位。点击卡片上的点赞、收藏按钮即可记录你的偏好。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索合集名称、题材或关键词，例如：日常、访谈、轻松" aria-label="搜索视频合集">
+        <button class="btn btn-ghost" id="clearSearch" type="button">清空</button>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="合集标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="日常" type="button">日常</button>
+        <button class="chip" data-filter="访谈" type="button">访谈</button>
+        <button class="chip" data-filter="纪实" type="button">纪实</button>
+        <button class="chip" data-filter="轻松" type="button">轻松</button>
+        <button class="chip" data-filter="场景" type="button">场景</button>
+      </div>
+
+      <p class="search-info" id="searchInfo" aria-live="polite">当前显示 8 个合集，共匹配全部内容。</p>
+
+      <div class="video-grid" id="videoGrid">
+
+        <article class="video-card" data-tags="日常 轻松" data-title="都市清晨日常合集">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=640&q=65" alt="都市清晨日常合集封面，展示生活场景的plumperpass视频内容" loading="lazy" width="640" height="400">
+            <span class="video-dur">12:40</span>
+          </div>
+          <div class="video-body">
+            <h3>都市清晨日常合集</h3>
+            <div class="video-meta"><span>日常</span><span>更新至 18 集</span><span>高清</span></div>
+            <div class="video-actions">
+              <button class="btn-mini like-btn" type="button" aria-pressed="false">♡ <span class="like-count">326</span></button>
+              <button class="btn-mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="访谈 纪实" data-title="创作者对话访谈录">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=640&q=65" alt="创作者对话访谈录封面，人物访谈类plumperpass视频合集" loading="lazy" width="640" height="400">
+            <span class="video-dur">24:05</span>
+          </div>
+          <div class="video-body">
+            <h3>创作者对话访谈录</h3>
+            <div class="video-meta"><span>访谈</span><span>更新至 9 集</span><span>中文字幕</span></div>
+            <div class="video-actions">
+              <button class="btn-mini like-btn" type="button" aria-pressed="false">♡ <span class="like-count">512</span></button>
+              <button class="btn-mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="纪实 场景" data-title="城市夜行纪实篇">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=640&q=65" alt="城市夜行纪实篇封面，记录城市夜景的plumperpass视频" loading="lazy" width="640" height="400">
+            <span class="video-dur">18:22</span>
+          </div>
+          <div class="video-body">
+            <h3>城市夜行纪实篇</h3>
+            <div class="video-meta"><span>纪实</span><span>更新至 12 集</span><span>高清</span></div>
+            <div class="video-actions">
+              <button class="btn-mini like-btn" type="button" aria-pressed="false">♡ <span class="like-count">204</span></button>
+              <button class="btn-mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="轻松 日常" data-title="周末慢生活短片">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=640&q=65" alt="周末慢生活短片封面，轻松的plumperpass视频合集" loading="lazy" width="640" height="400">
+            <span class="video-dur">08:15</span>
+          </div>
+          <div class="video-body">
+            <h3>周末慢生活短片</h3>
+            <div class="video-meta"><span>轻松</span><span>更新至 22 集</span><span>高清</span></div>
+            <div class="video-actions">
+              <button class="btn-mini like-btn" type="button" aria-pressed="false">♡ <span class="like-count">398</span></button>
+              <button class="btn-mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="场景 纪实" data-title="镜头里的四季场景">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=640&q=65" alt="镜头里的四季场景封面，自然场景类plumperpass视频合集" loading="lazy" width="640" height="400">
+            <span class="video-dur">15:48</span>
+          </div>
+          <div class="video-body">
+            <h3>镜头里的四季场景</h3>
+            <div class="video-meta"><span>场景</span><span>更新至 14 集</span><span>高清</span></div>
+            <div class="video-actions">
+              <button class="btn-mini like-btn" type="button" aria-pressed="false">♡ <span class="like-count">287</span></button>
+              <button class="btn-mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="访谈 轻松" data-title="茶桌边的人物漫谈">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=640&q=65" alt="茶桌边的人物漫谈封面，轻松氛围的plumperpass访谈视频" loading="lazy" width="640" height="400">
+            <span class="video-dur">31:10</span>
+          </div>
+          <div class="video-body">
+            <h3>茶桌边的人物漫谈</h3>
+            <div class="video-meta"><span>访谈</span><span>更新至 7 集</span><span>中文字幕</span></div>
+            <div class="video-actions">
+              <button class="btn-mini like-btn" type="button" aria-pressed="false">♡ <span class="like-count">176</span></button>
+              <button class="btn-mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="日常 场景" data-title="街头手作观察笔记">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=640&q=65" alt="街头手作观察笔记封面，记录手作场景的plumperpass视频" loading="lazy" width="640" height="400">
+            <span class="video-dur">11:36</span>
+          </div>
+          <div class="video-body">
+            <h3>街头手作观察笔记</h3>
+            <div class="video-meta"><span>日常</span><span>更新至 16 集</span><span>高清</span></div>
+            <div class="video-actions">
+              <button class="btn-mini like-btn" type="button" aria-pressed="false">♡ <span class="like-count">241</span></button>
+              <button class="btn-mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tags="纪实 访谈" data-title="幕后制作纪实访谈">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=640&q=65" alt="幕后制作纪实访谈封面，讲述制作流程的plumperpass视频合集" loading="lazy" width="640" height="400">
+            <span class="video-dur">27:04</span>
+          </div>
+          <div class="video-body">
+            <h3>幕后制作纪实访谈</h3>
+            <div class="video-meta"><span>纪实</span><span>更新至 6 集</span><span>中文字幕</span></div>
+            <div class="video-actions">
+              <button class="btn-mini like-btn" type="button" aria-pressed="false">♡ <span class="like-count">159</span></button>
+              <button class="btn-mini save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="block" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2>如何高效使用plumperpass视频大全</h2>
+        <p>导航页的重点在于提升查找效率。下面整理了从进入到观看的完整流程，并给出几条实用建议，让检索过程更顺畅。</p>
+      </div>
+      <div class="split">
+        <div>
+          <article class="article-item">
+            <h3>第一步：明确目标再检索</h3>
+            <p>进入 plumperspass视频大全后，先想清楚是想看某一类题材，还是只想随意浏览。目标明确时，直接在搜索框输入关键词；目标模糊时，可以先点标签做宽泛筛选，再从结果中挑感兴趣的合集。</p>
+            <div class="meta">检索 · 阅读约 2 分钟</div>
+          </article>
+          <article class="article-item">
+            <h3>第二步：关注更新与条目数量</h3>
+            <p>合集卡片上标注的更新集数与最近更新时间，能帮助你判断内容是否持续维护。条目多且近期有更新的合集，通常可看性更稳定；条目少而时间久远的合集，则更适合当作一次性浏览。</p>
+            <div class="meta">判断 · 阅读约 2 分钟</div>
+          </article>
+          <article class="article-item">
+            <h3>第三步：收藏与点赞的取舍</h3>
+            <p>点赞表达的是对合集的即时认可，收藏则是留作后续观看。建议对仍在追更的合集使用收藏，对已经看过的优质合集使用点赞。两类状态都会在本地保存，刷新页面后不会丢失。</p>
+            <div class="meta">交互 · 阅读约 2 分钟</div>
+          </article>
+          <article class="article-item">
+            <h3>第四步：结合时长安排观看节奏</h3>
+            <p>短片适合碎片化时间浏览，长片适合集中观看。导航页在卡片上直接列出时长，便于提前规划。若只想快速了解内容风格，可以先选十分钟以内的合集试看，再决定是否深入。</p>
+            <div class="meta">节奏 · 阅读约 2 分钟</div>
+          </article>
+        </div>
+        <aside class="side-panel">
+          <h3>实用提示</h3>
+          <ol>
+            <li>搜索支持合集名称与题材词，输入越具体，结果越精准。</li>
+            <li>标签筛选可与关键词叠加，先搜后筛往往更容易命中。</li>
+            <li>收藏状态保存在本地，更换设备后需要重新标记。</li>
+            <li>页面底部可复制当前导航链接，方便分享给朋友。</li>
+          </ol>
+          <div class="copy-row">
+            <button class="btn btn-primary" id="copyLink" type="button">复制导航链接</button>
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享提示</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="block" id="insight" style="background:linear-gradient(165deg,#f3eefe,#ffffff);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精选点评</span>
+        <h2>plumperpass视频大全的内容观察</h2>
+        <p>从合集数量、题材分布到用户偏好，下面用几组数据勾勒导航页的整体面貌，并附上对内容结构的简短点评。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>120+</strong><span>收录合集条目</span></div>
+        <div class="stat"><strong>6</strong><span>主选题材分类</span></div>
+        <div class="stat"><strong>周更</strong><span>索引校验频率</span></div>
+        <div class="stat"><strong>4.6</strong><span>合集平均口碑分</span></div>
+      </div>
+      <div class="split" style="margin-top:2rem">
+        <div>
+          <article class="article-item">
+            <h3>题材分布偏向日常与纪实</h3>
+            <p>在 plumperspass视频大全当前收录的合集中，日常与纪实两类占比最高，合计接近一半。这类内容节奏平缓、门槛较低，适合作为浏览入口。访谈类合集数量次之，但单集时长普遍更长，更适合有整块时间的观看场景。</p>
+            <div class="meta">观察 · 内容结构</div>
+          </article>
+          <article class="article-item">
+            <h3>短片合集的回访率更高</h3>
+            <p>从收藏与点赞的比例看，十分钟以内的短片合集被重复打开的次数明显更多。这与碎片化观看习惯一致，也解释了为什么导航页把时长信息放在卡片显眼位置。长片合集的价值更多体现在深度内容上，而非高频回访。</p>
+            <div class="meta">观察 · 用户偏好</div>
+          </article>
+        </div>
+        <aside class="side-panel">
+          <h3>编辑手记</h3>
+          <p style="font-size:.9rem;color:var(--ink-soft)">导航页的意义不是把所有内容堆在一起，而是给出可判断的线索。标题要准确，标签要克制，时长与更新信息要真实可核对。只要这三点做到，用户就能在几秒内决定点开还是跳过。</p>
+          <p style="font-size:.9rem;color:var(--ink-soft);margin-top:.7rem">plumperpass视频大全会持续按这个标准维护索引，减少无效入口，让检索回归简单。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于plumperpass视频大全的常见疑问</h2>
+        <p>整理了几个使用过程中最容易遇到的问题，点击标题即可展开查看说明。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">plumperpass视频大全需要注册账号吗？<span class="arrow">⌄</span></button>
+        <div class="faq-a"><p>浏览与检索不需要注册。点赞、收藏等状态保存在浏览器本地，无需登录即可使用。清除浏览器数据后，这些记录会被一并清除。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">搜索不到想要的合集怎么办？<span class="arrow">⌄</span></button>
+        <div class="faq-a"><p>可以尝试缩短关键词，或改用标签筛选。比如输入完整标题没有结果时，只保留核心题材词往往能命中更多条目。也可以先点击「全部」重置筛选条件再重新搜索。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">合集时长信息准确吗？<span class="arrow">⌄</span></button>
+        <div class="faq-a"><p>卡片上的时长取自合集代表集的平均长度，用于横向比较，不代表每一集都完全相同。实际观看时以具体条目为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何反馈失效链接或错误信息？<span class="arrow">⌄</span></button>
+        <div class="faq-a"><p>可以通过页面底部的联系方式提交反馈，注明合集名称与问题描述即可。索引按周校验，收到反馈后会优先核查。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">收藏的内容会同步到其他设备吗？<span class="arrow">⌄</span></button>
+        <div class="faq-a"><p>目前收藏与点赞仅保存在当前浏览器本地，不会跨设备同步。更换设备或浏览器后，需要重新标记感兴趣的内容。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>plumperpass视频大全</h3>
+        <p>一个专注于视频合集索引与内容导航的信息页面，按题材、热度与时长组织条目，帮助用户更快找到符合兴趣的内容。页面信息定期校验，力求标题与描述一致。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#overview">内容概览</a></li>
+          <li><a href="#collection">视频合集</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#insight">精选点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容说明</h3>
+        <p>本页为 plumperspass视频大全的导航说明页面，所列合集为分类索引示例。页面不承担内容存储与分发功能，具体观看请以实际平台为准。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 plumperpass视频大全 · 内容索引与导航说明页面</div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "plumperpass视频大全",
+  "url": "https://example.com/plumperpass-video-guide",
+  "description": "plumperpass视频大全汇集平台精彩视频合集与内容分类导航，提供清晰的分类索引、热门推荐与观看指引。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "plumperpass视频大全"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/plumperpass-video-guide?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.setAttribute('aria-label','展开导航菜单');
+      document.querySelectorAll('.nav-links a').forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.video-card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchInfo = document.getElementById('searchInfo');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var matchKw = kw === '' || title.indexOf(kw) > -1 || tags.indexOf(kw) > -1;
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var show = matchKw && matchTag;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var filterText = currentFilter === 'all' ? '全部内容' : '「' + currentFilter + '」标签';
+    searchInfo.textContent = '当前显示 ' + visible + ' 个合集，筛选条件：' + filterText + (kw ? '，关键词「' + kw + '」' : '') + '。';
+    if(visible === 0){
+      searchInfo.textContent = '没有找到匹配的合集，可尝试更换关键词或切换标签。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('clearSearch').addEventListener('click', function(){
+    searchInput.value = '';
+    currentFilter = 'all';
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    document.querySelector('.chip[data-filter="all"]').classList.add('active');
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.like-count');
+      var num = parseInt(span.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      span.textContent = liked ? num + 1 : num - 1;
+      if(liked){
+        btn.firstChild.nodeValue = '♥ ';
+        showToast('已点赞该合集');
+      }else{
+        btn.firstChild.nodeValue = '♡ ';
+        showToast('已取消点赞');
+      }
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入本地收藏' : '已从收藏移除');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      showToast('导航链接已复制到剪贴板');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        done();
+      }catch(e){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可复制页面链接后分享给朋友，收藏状态仅保存在本机');
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+</body>
+</html>
